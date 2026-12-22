@@ -17,7 +17,8 @@ import {
   X,
 } from "lucide-react";
 
-const API_BASE = "http://localhost:5000";
+// const API_BASE = "http://localhost:5000";
+const API_BASE = "https://s-qasy-ai.vercel.app/api";
 
 // Tool configuration kept in one simple array
 const TOOLS = [
